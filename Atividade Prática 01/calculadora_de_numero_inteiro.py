@@ -1,0 +1,6 @@
+A = int(input("Informe o valor A: "))
+B = int(input("Informe o valor B: "))
+C = int(input("Informe o valor C: "))
+D = int(input("Informe o valor D: "))
+diferenca = (A * B - C * D)
+print(f"DIFERENCA = {diferenca}")
